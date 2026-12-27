@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Capabilities from "@/components/Capabilities";
+import Industries from "@/components/Industries";
 import Work from "@/components/Work";
 import Process from "@/components/Process";
 import Stack from "@/components/Stack";
@@ -22,6 +23,7 @@ export default function Home() {
       <main id="top">
         <Hero />
         <Capabilities />
+        <Industries />
         <Work />
         <Process />
         <Stack />

@@ -239,6 +239,44 @@ input.input:-webkit-autofill:focus {
   caret-color: var(--color-text);
 }
 
+/* Industries */
+.ind-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.ind-head {
+  padding: 4px 12px 24px 0;
+}
+.ind-card {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  min-width: 0;
+  min-height: 360px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--line);
+  transition: background 0.18s, border-color 0.18s;
+}
+.ind-card:hover {
+  background: var(--ind-tint);
+  border-color: var(--ind-color);
+}
+.ind-cta {
+  align-self: end;
+  padding: 24px 0 4px 28px;
+}
+@media (max-width: 1000px) {
+  .ind-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ind-head { grid-column: 1 / -1; padding-bottom: 8px; }
+}
+@media (max-width: 640px) {
+  .ind-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .ind-card { min-height: 0; padding: 22px; }
+  .ind-cta { padding: 16px 0 0; }
+}
+
 @keyframes cdraw {
   to { stroke-dashoffset: 0; }
 }
