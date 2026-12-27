@@ -91,34 +91,6 @@ const jsonLd = {
       ],
       parentOrganization: { "@id": `${SITE_URL}/#org` },
     },
-    {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
-        { "@type": "ListItem", position: 2, name: "Work", item: `${SITE_URL}/#work` },
-      ],
-    },
-    {
-      "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Who owns the code?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "You do, from the first commit. Repositories live in your organisation and we work inside it.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What happens if we stop working together?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "A four-week handover: runbooks, architecture decision records, credential transfer and two weeks of shadowing with whoever takes over.",
-          },
-        },
-      ],
-    },
   ],
 };
 

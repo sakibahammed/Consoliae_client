@@ -95,7 +95,7 @@ export default function Header() {
           }}
         >
           <a
-            href="#top"
+            href="/#top"
             aria-label="Consoliae — home"
             style={{
               display: "inline-flex",
@@ -143,7 +143,7 @@ export default function Header() {
               return (
                 <a
                   key={s.id}
-                  href={`#${s.id}`}
+                  href={`/#${s.id}`}
                   aria-current={isActive ? "true" : undefined}
                   style={{
                     fontSize: 13.5,
@@ -160,7 +160,7 @@ export default function Header() {
           </nav>
 
           <a
-            href="#contact"
+            href="/#contact"
             className="btn btn-primary hidden sm:inline-flex"
             style={{ flex: "none", padding: "9px 16px", fontSize: 14 }}
           >
@@ -215,12 +215,12 @@ export default function Header() {
         aria-hidden={!menuOpen}
       >
         {SECTIONS.map((s) => (
-          <a key={s.id} href={`#${s.id}`} onClick={() => setMenuOpen(false)}>
+          <a key={s.id} href={`/#${s.id}`} onClick={() => setMenuOpen(false)}>
             {s.label}
           </a>
         ))}
         <a
-          href="#contact"
+          href="/#contact"
           onClick={() => setMenuOpen(false)}
           className="btn btn-primary"
           style={{ marginTop: 16, padding: "12px 18px", fontSize: 15 }}

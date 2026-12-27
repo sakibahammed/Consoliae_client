@@ -83,12 +83,13 @@ export default function Footer() {
             Site
           </h2>
           <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 8, fontSize: 14 }}>
-            <li><a href="#capabilities" style={{ textDecoration: "none" }}>Capabilities</a></li>
-            <li><a href="#work" style={{ textDecoration: "none" }}>Work</a></li>
-            <li><a href="#process" style={{ textDecoration: "none" }}>Process</a></li>
-            <li><a href="#reach" style={{ textDecoration: "none" }}>Where systems run</a></li>
-            <li><a href="#estimator" style={{ textDecoration: "none" }}>Estimator</a></li>
-            <li><a href="#faq" style={{ textDecoration: "none" }}>FAQ</a></li>
+            <li><a href="/#capabilities" style={{ textDecoration: "none" }}>Capabilities</a></li>
+            <li><a href="/#work" style={{ textDecoration: "none" }}>Work</a></li>
+            <li><a href="/#projects" style={{ textDecoration: "none" }}>Key projects</a></li>
+            <li><a href="/#process" style={{ textDecoration: "none" }}>Process</a></li>
+            <li><a href="/#reach" style={{ textDecoration: "none" }}>Where systems run</a></li>
+            <li><a href="/#estimator" style={{ textDecoration: "none" }}>Estimator</a></li>
+            <li><a href="/#faq" style={{ textDecoration: "none" }}>FAQ</a></li>
           </ul>
         </nav>
         <div>
