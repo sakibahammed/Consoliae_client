@@ -31,10 +31,12 @@ export default function Reveal({
       className={className}
       style={style}
       aria-labelledby={ariaLabelledBy}
-      initial={reduced ? false : { opacity: 0, y }}
-      whileInView={reduced ? undefined : { opacity: 1, y: 0 }}
+      // The server renders `initial`, so it must not depend on the client-only
+      // reduced-motion check; reduced motion just makes the reveal instant.
+      initial={{ opacity: 0, y }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-10% 0px" }}
-      transition={{ duration: 0.62, ease: [0.22, 0.9, 0.24, 1], delay }}
+      transition={reduced ? { duration: 0 } : { duration: 0.62, ease: [0.22, 0.9, 0.24, 1], delay }}
     >
       {children}
     </MotionTag>
